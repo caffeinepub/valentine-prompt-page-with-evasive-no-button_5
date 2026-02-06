@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Valentine's Day prompt page with heading \"Hey Babe! Will you be my VALENTINE?\", YES and NO buttons positioned side-by-side without overlap (NO becomes evasive on hover with collision avoidance), success screen showing \"Happy Valentine's Day Puchki\", and background music with play/pause control that persists across both screens.",
+  "frontend/src/index.css": "Global styles with a romantic Valentine's Day color palette using OKLCH (warm rose/pink/red tones) for both light and dark modes, plus custom animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Inter font family added and extended with Valentine's Day themed design tokens."
+}

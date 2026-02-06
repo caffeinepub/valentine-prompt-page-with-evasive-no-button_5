@@ -1,0 +1,54 @@
+{
+  "kind": "build_request",
+  "title": "Update Valentine heading capitalization/punctuation and fix overlapping YES/NO buttons",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the main heading text on the initial screen to exactly: \"Hey Babe! Will you be my VALENTINE?\"",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-request"
+        ],
+        "quotes": [
+          "Text should be \"Hey Babe! Will you be my VALENTINE?\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the initial screen, the heading text matches exactly: \"Hey Babe! Will you be my VALENTINE?\" (including capitalization and the question mark)."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Fix the initial layout/positioning so the YES and NO buttons do not overlap and are rendered side-by-side in a single row directly beneath the heading, while preserving existing behavior (YES stays static; NO remains evasive on hover).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-request"
+        ],
+        "quotes": [
+          "Also NO and YES buttons are overlapping. Fix those as well"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On initial page load, the YES and NO buttons are both visible, horizontally aligned in the same row under the heading, and do not overlap.",
+        "YES button position remains static during mouse interactions.",
+        "NO button continues to evade the cursor on hover (mouse enter) without overlapping the YES button after the first move.",
+        "Layout works at common viewport widths (mobile and desktop) without button overlap or clipping."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (Shadcn UI components are read-only).",
+    "Do not modify immutable hook/entry files listed in SYSTEM_CONTEXT (e.g., frontend/src/main.tsx, frontend/src/hooks/useActor.ts, frontend/src/hooks/useInternetIdentity.ts/tsx)."
+  ],
+  "nonGoals": [
+    "No backend/canister changes (backend/main.mo remains unchanged).",
+    "No changes to the second-screen text (\"Happy Valentine's Day Puchki\") or background music behavior unless required to resolve the button overlap issue."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine heading text update + non-overlapping YES/NO button row",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Update the initial screen heading to the exact requested capitalization and punctuation.",
+      "acceptanceCriteria": [
+        "On the initial screen, the heading text matches exactly: \"Hey Babe! Will you be my VALENTINE?\" (including capitalization and the question mark)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Change the initial screen <h1> heading string to exactly: \"Hey Babe! Will you be my VALENTINE?\" while keeping all other second-screen text and audio behavior unchanged."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Fix initial YES/NO layout to be side-by-side under the heading without overlap, while keeping YES static and NO evasive on hover.",
+      "acceptanceCriteria": [
+        "On initial page load, the YES and NO buttons are both visible, horizontally aligned in the same row under the heading, and do not overlap.",
+        "YES button position remains static during mouse interactions.",
+        "NO button continues to evade the cursor on hover (mouse enter) without overlapping the YES button after the first move.",
+        "Layout works at common viewport widths (mobile and desktop) without button overlap or clipping."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Refactor the initial button area so YES and NO appear side-by-side in a single flex row directly beneath the heading (responsive gap/width as needed), using the existing shadcn-ui Button component for styling/consistency (verify the component's usage instructions before implementing). Keep YES in normal flow and static. Keep NO as an absolutely-positioned evasive button, but initialize its absolute coordinates from a measured placeholder position in the row so it starts aligned without overlap. Update the evasive movement logic to avoid overlapping the YES button after moving (e.g., compute the YES button bounds and reject/regen candidate positions that intersect), and recalculate initial positioning on resize to prevent mobile/desktop overlap or clipping."
+        }
+      ]
+    }
+  ]
+}

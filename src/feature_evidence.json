@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-main-heading-text-on-the-initial-screen-to-exactly-hey-babe-will-you-be-my-valentine",
+      "featureTitle": "Update the main heading text on the initial screen to exactly: \"Hey Babe! Will you be my VALENTINE?\"",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-initial-layout-positioning-so-the-yes-and-no-buttons-do-not-overlap-and-are-rendered-side-by-side-in-a-single-row-directly-beneath-the-heading-while-preserving-existing-behavior-yes-stays-static-no-remains-evasive-on-hover",
+      "featureTitle": "Fix the initial layout/positioning so the YES and NO buttons do not overlap and are rendered side-by-side in a single row directly beneath the heading, while preserving existing behavior (YES stays static; NO remains evasive on hover).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Build a simple interactive Valentine webpage with a custom heading, YES/NO buttons initially in the same row, music playback, and a second-screen message shown after interaction; YES stays static while NO evades the mouse.",
+  "architectural_notes": [
+    "Add simple two-state UI flow (initial prompt screen -> second screen with message) triggered by user interaction.",
+    "Ensure button container layout prevents overlap (e.g., flex row with gap) while preserving YES static and NO evasive behavior."
+  ],
+  "known_issues": [
+    "YES and NO buttons are overlapping on the initial screen."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-ui-that-displays-a-large-heading-with-the-exact-text-will-you-be-my-valentine-and-directly-beneath-it-two-buttons-labeled-yes-and-no",
+      "title": "Create a single-page UI that displays a large heading with the exact text \"WILL YOU BE MY VALENTINE\" and, directly beneath it, two buttons labeled \"YES\" and \"NO\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-behavior-so-the-yes-button-remains-static-no-position-changes-or-avoidance-behavior-during-mouse-interactions",
+      "title": "Implement behavior so the \"YES\" button remains static (no position changes or avoidance behavior) during mouse interactions.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-evasive-interaction-for-the-no-button-when-the-user-attempts-to-hover-over-the-no-button-mouse-enters-approaches-the-button-should-quickly-move-to-a-different-position-so-the-cursor-cannot-easily-remain-on-it",
+      "title": "Implement an evasive interaction for the \"NO\" button: when the user attempts to hover over the \"NO\" button (mouse enters/approaches), the button should quickly move to a different position so the cursor cannot easily remain on it.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-romantic-visual-theme-across-the-page-colors-typography-spacing-and-button-styling-that-fits-a-valentine-prompt-avoid-using-a-blue-and-purple-color-scheme",
+      "title": "Apply a coherent, romantic visual theme across the page (colors, typography, spacing, and button styling) that fits a Valentine prompt. Avoid using a blue-and-purple color scheme.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-main-prompt-heading-text-to-exactly-hey-babe-will-you-be-my-valentine",
+      "title": "Update the main prompt heading text to exactly: \"Hey Babe! Will you be my Valentine\".",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-on-initial-page-load-render-the-yes-and-no-buttons-in-the-same-row-directly-beneath-the-heading-side-by-side-keep-existing-behavior-that-the-yes-button-remains-static-and-the-no-button-evades-the-mouse-on-hover",
+      "title": "On initial page load, render the \"YES\" and \"NO\" buttons in the same row directly beneath the heading (side-by-side). Keep existing behavior that the YES button remains static and the NO button evades the mouse on hover.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-second-screen-the-screen-shown-after-clicking-yes-so-it-displays-the-text-exactly-happy-valentine-s-day-puchki",
+      "title": "Update the second screen (the screen shown after clicking \"YES\") so it displays the text exactly: \"Happy Valentine's Day Puchki\".",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-background-music-audio-playback-to-the-valentine-page-experience",
+      "title": "Add background music/audio playback to the Valentine page experience.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-main-heading-text-on-the-initial-screen-to-exactly-hey-babe-will-you-be-my-valentine",
+      "title": "Update the main heading text on the initial screen to exactly: \"Hey Babe! Will you be my VALENTINE?\"",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-initial-layout-positioning-so-the-yes-and-no-buttons-do-not-overlap-and-are-rendered-side-by-side-in-a-single-row-directly-beneath-the-heading-while-preserving-existing-behavior-yes-stays-static-no-remains-evasive-on-hover",
+      "title": "Fix the initial layout/positioning so the YES and NO buttons do not overlap and are rendered side-by-side in a single row directly beneath the heading, while preserving existing behavior (YES stays static; NO remains evasive on hover).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create webpage with heading text \"WILL YOU BE MY VALENTINE\"",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add two buttons labeled YES and NO beneath the heading",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Keep YES button static (no movement/avoidance behavior)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Make NO button move away when the user tries to hover over it (mouse-hover avoidance behavior)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add background music/audio playback to the page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Change heading text to \"Hey Babe! Will you be my Valentine\"",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Place YES and NO buttons in the same row on initial load",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add a second page/screen that displays the text \"Happy Valentine's Day Puchki\"",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Update heading text to exactly: \"Hey Babe! Will you be my VALENTINE?\"",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Fix layout so YES and NO buttons do not overlap (render side-by-side beneath heading)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Valentine prompt page with evasive NO button",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

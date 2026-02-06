@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no methods defined.",
+  "feature_evidence.json": "Lists implemented feature reports linking specific UI changes in App.tsx to requirements and components.",
+  "frontend-file-summaries.txt": "Provides short descriptions of key frontend files including App.tsx, index.css, and tailwind config.",
+  "frontend/index.css": "Tailwind base layer defining color variables and styles for a themed UI with light and dark modes.",
+  "frontend/index.html": "Basic HTML shell mounting the React app at #root and loading main.tsx.",
+  "frontend/src/App.tsx": "Main UI with Valentine prompt, YES success flow, evasive NO button positioning logic, and music control.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and managing a backend actor instance tied to Internet Identity authentication.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for Internet Identity login, identity loading, and auth state management.",
+  "frontend/src/index.css": "Valentine-themed global styles, OKLCH color variables, Inter font, and animation utilities.",
+  "frontend/src/main.tsx": "React entry point initializing QueryClient and InternetIdentityProvider before rendering App.",
+  "frontend/tailwind.config.js": "Tailwind config extending colors, fonts, tokens, and animations for themed styling.",
+  "project_state.json": "Defines the project’s build state, required UI behaviors, romantic theme styling, and issues, including button layout and interaction rules for the Valentine webpage."
+}
